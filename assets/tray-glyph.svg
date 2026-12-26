@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">wslc-gui tray glyph</title>
+  <!-- Bold high-contrast isometric cube silhouette for 16–32px notification-area rendering -->
+  <polygon points="128,18 224,73.5 224,182.5 128,238 32,182.5 32,73.5" fill="#0F172A"/>
+  <!-- Top facet -->
+  <polygon points="128,32 212,80.5 128,129 44,80.5" fill="#F8FAFC"/>
+  <!-- Left facet -->
+  <polygon points="44,80.5 128,129 128,224 44,175.5" fill="#CBD5E1"/>
+  <!-- Right facet -->
+  <polygon points="128,129 212,80.5 212,175.5 128,224" fill="#64748B"/>
+  <!-- Bold interior facet separators (width 14 >> 2.5% viewBox for 16px legibility) -->
+  <path d="M 44 80.5 L 128 129 L 212 80.5 M 128 129 L 128 224" fill="none" stroke="#0F172A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,74 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/wslc-driver",
+    "crates/wslc-core",
+    "crates/wslc-platform",
+    "app",
+]
+exclude = ["xtask"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.101"
+license-file = "LICENSE"
+repository = "https://github.com/1gcat/wslc-gui"
+authors = ["1gcat"]
+
+[workspace.dependencies]
+# Internal crates
+wslc-driver = { path = "crates/wslc-driver" }
+wslc-core = { path = "crates/wslc-core" }
+wslc-platform = { path = "crates/wslc-platform" }
+
+# UI & Testing
+cpui = { version = "0.4.3", features = ["i18n", "png"] }
+cpui-test = "0.4.3"
+
+# Async & Concurrency
+async-trait = "0.1.92"
+tokio = { version = "1.55.0", features = ["rt-multi-thread", "process", "time", "sync", "io-util", "macros"] }
+tokio-util = "0.7.20"
+futures-util = "0.3.34"
+parking_lot = "0.13.0"
+
+# Logging & Diagnostics
+tracing = "0.1.45"
+tracing-subscriber = { version = "0.3.24", features = ["env-filter", "fmt", "local-time"] }
+tracing-appender = "0.2.6"
+
+# Error Handling
+thiserror = "2.0.24"
+anyhow = "1.0.105"
+
+# Serialization & Config
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+toml = "1.2.3"
+yaml-rust2 = "0.13.2"
+
+# Time & Parsing
+chrono = "0.4.46"
+semver = "1.0.28"
+shlex = "2.0.1"
+regex = "1.13.2"
+
+# HTTP & Updater
+reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "json", "stream"] }
+sha2 = "0.11.3"
+url = "2.5.9"
+
+# Windows Integration
+tray-icon = "0.29.0"
+muda = "0.22.3"
+directories = "6.0.0"
+open = "5.4.5"
+windows-sys = "0.59"
+winrt-toast-reborn = "0.3.8"
+
+# Testing
+tempfile = "3.27.0"
+
+[profile.release]
+trim-paths = "object"

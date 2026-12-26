@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="title">
+  <title id="title">wslc-gui logo (dark background)</title>
+  <defs>
+    <linearGradient id="bg-grad-dark" x1="20" y1="12" x2="236" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </linearGradient>
+    <radialGradient id="ambient-glow-dark" cx="128" cy="70" r="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border-cyan" x1="24" y1="12" x2="232" y2="244" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC"/>
+      <stop offset="48%" stop-color="#38BDF8" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="facet-top-dark" x1="56" y1="78" x2="196" y2="94" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#BAE6FD"/>
+      <stop offset="45%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <linearGradient id="facet-left-dark" x1="54" y1="88" x2="128" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0EA5E9"/>
+      <stop offset="100%" stop-color="#0369A1"/>
+    </linearGradient>
+    <linearGradient id="facet-right-dark" x1="128" y1="124" x2="202" y2="180" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="ridge-glow-dark" x1="128" y1="128" x2="202" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <clipPath id="cube-clip-dark">
+      <polygon points="128,42 202.5,85 202.5,171 128,214 53.5,171 53.5,85"/>
+    </clipPath>
+    <clipPath id="right-facet-clip-dark">
+      <polygon points="128,128 202.5,85 202.5,171 128,214"/>
+    </clipPath>
+  </defs>
+
+  <!-- Rounded squircle badge with elevated Arctic Cyan border for dark surfaces -->
+  <rect x="8" y="8" width="240" height="240" rx="53" fill="url(#bg-grad-dark)"/>
+  <rect x="8" y="8" width="240" height="240" rx="53" fill="url(#ambient-glow-dark)"/>
+  <rect x="11.5" y="11.5" width="233" height="233" rx="49.5" fill="none" stroke="url(#border-cyan)" stroke-width="7"/>
+
+  <!-- Isometric hexagonal container cube -->
+  <g clip-path="url(#cube-clip-dark)">
+    <!-- Top facet: Windows host surface -->
+    <polygon points="128,42 202.5,85 128,128 53.5,85" fill="url(#facet-top-dark)"/>
+    <line x1="87.5" y1="83.5" x2="131" y2="108.5" stroke="#0369A1" stroke-opacity="0.44" stroke-width="8.5" stroke-linecap="round"/>
+    <line x1="106.2" y1="72.5" x2="149.7" y2="97.5" stroke="#0369A1" stroke-opacity="0.44" stroke-width="8.5" stroke-linecap="round"/>
+    <line x1="125" y1="61.5" x2="168.5" y2="86.5" stroke="#0369A1" stroke-opacity="0.44" stroke-width="8.5" stroke-linecap="round"/>
+
+    <!-- Left facet: WSL Linux runtime layer -->
+    <polygon points="53.5,85 128,128 128,214 53.5,171" fill="url(#facet-left-dark)"/>
+    <line x1="70" y1="124" x2="112" y2="148.2" stroke="#E0F2FE" stroke-opacity="0.52" stroke-width="9" stroke-linecap="round"/>
+    <line x1="70" y1="150" x2="112" y2="174.2" stroke="#E0F2FE" stroke-opacity="0.34" stroke-width="9" stroke-linecap="round"/>
+
+    <!-- Right facet: Isolated container workload -->
+    <polygon points="128,128 202.5,85 202.5,171 128,214" fill="url(#facet-right-dark)"/>
+
+    <!-- Modular facet seams (sharp Y-junction) -->
+    <polyline points="53.5,85 128,128 202.5,85" fill="none" stroke="#020617" stroke-width="7" stroke-linejoin="round"/>
+    <line x1="128" y1="128" x2="128" y2="214" stroke="#020617" stroke-width="7"/>
+
+    <!-- Luminous ridge highlight strictly along right facet top edge -->
+    <line x1="131.5" y1="130" x2="202.5" y2="89" stroke="url(#ridge-glow-dark)" stroke-width="7" clip-path="url(#right-facet-clip-dark)"/>
+
+    <!-- Crisp terminal chevron (>_) cut onto right facet -->
+    <polyline points="142,146 161,155 142,184" fill="none" stroke="#BAE6FD" stroke-width="9.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <line x1="168" y1="173" x2="188" y2="161.5" stroke="#7DD3FC" stroke-width="9.5" stroke-linecap="round"/>
+  </g>
+</svg>

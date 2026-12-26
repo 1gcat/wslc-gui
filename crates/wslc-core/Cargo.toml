@@ -1,0 +1,37 @@
+[package]
+name = "wslc-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license-file.workspace = true
+repository.workspace = true
+authors.workspace = true
+
+[features]
+default = []
+portable = []
+
+[dependencies]
+wslc-driver.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+toml.workspace = true
+yaml-rust2.workspace = true
+shlex.workspace = true
+directories.workspace = true
+thiserror.workspace = true
+tracing.workspace = true
+chrono.workspace = true
+futures-util.workspace = true
+parking_lot.workspace = true
+regex.workspace = true
+reqwest.workspace = true
+semver.workspace = true
+url.workspace = true
+sha2.workspace = true
+tokio.workspace = true
+tokio-util.workspace = true
+
+[dev-dependencies]
+async-trait.workspace = true
+tempfile.workspace = true
